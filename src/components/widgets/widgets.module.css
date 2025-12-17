@@ -1,0 +1,402 @@
+.widget {
+  background: var(--color-surface);
+  border-radius: 16px;
+  padding: 16px;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+}
+
+.widgetHeader {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 12px;
+}
+
+.widgetTitle {
+  font-size: 14px;
+  font-weight: 600;
+  color: var(--color-text);
+  margin: 0;
+}
+
+.iconButton {
+  background: transparent;
+  border: none;
+  color: var(--color-text-secondary);
+  cursor: pointer;
+  padding: 4px;
+  border-radius: 8px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: all 0.2s;
+}
+
+.iconButton:hover {
+  background: var(--color-primary);
+  color: white;
+}
+
+.linkButton {
+  background: transparent;
+  border: none;
+  color: var(--color-primary);
+  cursor: pointer;
+  font-size: 12px;
+  font-weight: 500;
+}
+
+.linkButton:hover {
+  text-decoration: underline;
+}
+
+/* Balance Widget */
+.balanceContainer {
+  margin: 8px 0;
+}
+
+.balanceAmount {
+  font-size: 28px;
+  font-weight: 700;
+  color: var(--color-text);
+  display: block;
+}
+
+.balanceTrend {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  margin-top: 4px;
+}
+
+.trendIconUp {
+  color: var(--color-success);
+}
+
+.trendText {
+  font-size: 12px;
+  color: var(--color-success);
+  font-weight: 500;
+}
+
+.accountNumber {
+  font-size: 11px;
+  color: var(--color-text-secondary);
+  margin-top: auto;
+}
+
+/* Transactions Widget */
+.transactionsList {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  overflow-y: auto;
+  flex: 1;
+}
+
+.transactionItem {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.transactionIcon {
+  width: 36px;
+  height: 36px;
+  border-radius: 10px;
+  background: var(--color-background);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 16px;
+}
+
+.transactionInfo {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+}
+
+.transactionLabel {
+  font-size: 13px;
+  font-weight: 500;
+  color: var(--color-text);
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.transactionCategory {
+  font-size: 11px;
+  color: var(--color-text-secondary);
+}
+
+.transactionAmount {
+  font-size: 13px;
+  font-weight: 600;
+}
+
+.transactionAmount.positive {
+  color: var(--color-success);
+}
+
+.transactionAmount.negative {
+  color: var(--color-text);
+}
+
+/* Chart Widget */
+.chartContainer {
+  position: relative;
+  flex: 1;
+  min-height: 0;
+}
+
+.chartTotal {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  text-align: center;
+}
+
+.chartTotalLabel {
+  display: block;
+  font-size: 10px;
+  color: var(--color-text-secondary);
+}
+
+.chartTotalAmount {
+  display: block;
+  font-size: 14px;
+  font-weight: 700;
+  color: var(--color-text);
+}
+
+.categoryList {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  margin-top: 8px;
+}
+
+.categoryItem {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 12px;
+}
+
+.categoryDot {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  flex-shrink: 0;
+}
+
+.categoryName {
+  flex: 1;
+  color: var(--color-text-secondary);
+}
+
+.categoryAmount {
+  color: var(--color-text);
+  font-weight: 500;
+}
+
+/* Goals Widget */
+.goalsList {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  overflow-y: auto;
+  flex: 1;
+}
+
+.goalItem {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.goalHeader {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.goalIcon {
+  font-size: 16px;
+}
+
+.goalName {
+  flex: 1;
+  font-size: 13px;
+  font-weight: 500;
+  color: var(--color-text);
+}
+
+.goalProgress {
+  font-size: 12px;
+  font-weight: 600;
+  color: var(--color-primary);
+}
+
+.progressBarBg {
+  height: 6px;
+  background: var(--color-background);
+  border-radius: 3px;
+  overflow: hidden;
+}
+
+.progressBarFill {
+  height: 100%;
+  border-radius: 3px;
+  transition: width 0.3s ease;
+}
+
+.goalAmounts {
+  display: flex;
+  font-size: 11px;
+  color: var(--color-text-secondary);
+}
+
+.goalTarget {
+  color: var(--color-text-secondary);
+}
+
+/* Quick Actions Widget */
+.actionsGrid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 10px;
+  flex: 1;
+}
+
+.actionButton {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  background: var(--color-background);
+  border: none;
+  border-radius: 12px;
+  padding: 12px;
+  cursor: pointer;
+  transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.actionButton:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
+}
+
+.actionIconWrapper {
+  width: 40px;
+  height: 40px;
+  border-radius: 12px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.actionLabel {
+  font-size: 11px;
+  font-weight: 500;
+  color: var(--color-text);
+}
+
+/* Monthly Overview Widget */
+.legendContainer {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  margin-top: 8px;
+}
+
+.legendItem {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 11px;
+  color: var(--color-text-secondary);
+}
+
+.legendDot {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+}
+
+/* Tips Widget */
+.tipsContainer {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  overflow-y: auto;
+  flex: 1;
+}
+
+.tipCard {
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+  padding: 10px;
+  background: var(--color-background);
+  border-radius: 10px;
+}
+
+.tipIconWrapper {
+  width: 32px;
+  height: 32px;
+  border-radius: 8px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.tipContent {
+  flex: 1;
+  min-width: 0;
+}
+
+.tipTitle {
+  display: block;
+  font-size: 12px;
+  font-weight: 600;
+  color: var(--color-text);
+  margin-bottom: 2px;
+}
+
+.tipText {
+  font-size: 11px;
+  color: var(--color-text-secondary);
+  margin: 0;
+  line-height: 1.4;
+}
+
+.dismissButton {
+  background: transparent;
+  border: none;
+  color: var(--color-text-secondary);
+  cursor: pointer;
+  padding: 2px;
+  opacity: 0.5;
+  transition: opacity 0.2s;
+}
+
+.dismissButton:hover {
+  opacity: 1;
+}
+
+.emptyState {
+  text-align: center;
+  color: var(--color-text-secondary);
+  font-size: 13px;
+  margin: auto;
+}

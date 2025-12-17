@@ -1,0 +1,38 @@
+<svg viewBox="0 0 200 200" xmlns="http://www.w3.org/2000/svg">
+  <!-- Maze Bank Logo - Un labyrinthe simplifié formant un M avec une sortie évidente -->
+  <defs>
+    <linearGradient id="mazeGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#6366f1"/>
+      <stop offset="100%" style="stop-color:#8b5cf6"/>
+    </linearGradient>
+    <linearGradient id="accentGradient" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" style="stop-color:#22d3ee"/>
+      <stop offset="100%" style="stop-color:#10b981"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Fond circulaire -->
+  <circle cx="100" cy="100" r="95" fill="url(#mazeGradient)"/>
+
+  <!-- Labyrinthe simplifié formant un M -->
+  <g stroke="white" stroke-width="6" fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <!-- Ligne gauche du M -->
+    <path d="M 45 150 L 45 60"/>
+    <!-- Montée gauche -->
+    <path d="M 45 60 L 75 90"/>
+    <!-- Centre du M -->
+    <path d="M 75 90 L 100 60"/>
+    <path d="M 100 60 L 125 90"/>
+    <!-- Montée droite -->
+    <path d="M 125 90 L 155 60"/>
+    <!-- Ligne droite du M -->
+    <path d="M 155 60 L 155 150"/>
+  </g>
+
+  <!-- Accent - petit point de sortie (montre la simplicité) -->
+  <circle cx="100" cy="60" r="8" fill="url(#accentGradient)"/>
+
+  <!-- Points décoratifs façon labyrinthe moderne -->
+  <circle cx="45" cy="150" r="6" fill="white"/>
+  <circle cx="155" cy="150" r="6" fill="white"/>
+</svg>
