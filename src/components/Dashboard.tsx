@@ -148,7 +148,7 @@ export function Dashboard({ editMode }: DashboardProps) {
         className={styles.grid}
         layout={layout}
         cols={4}
-        rowHeight={80}
+        rowHeight={100}
         width={containerWidth}
         onLayoutChange={handleLayoutChange}
         isDraggable={editMode}

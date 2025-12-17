@@ -141,11 +141,11 @@ export const tips = [
 ];
 
 export const defaultWidgets: WidgetConfig[] = [
-  { i: 'balance', x: 0, y: 0, w: 2, h: 2, minW: 1, minH: 2, type: 'balance', visible: true },
-  { i: 'quick-actions', x: 2, y: 0, w: 2, h: 2, minW: 2, minH: 2, type: 'quick-actions', visible: true },
-  { i: 'transactions', x: 0, y: 2, w: 2, h: 3, minW: 2, minH: 2, type: 'transactions', visible: true },
-  { i: 'spending-chart', x: 2, y: 2, w: 2, h: 3, minW: 2, minH: 2, type: 'spending-chart', visible: true },
-  { i: 'savings-goals', x: 0, y: 5, w: 2, h: 3, minW: 2, minH: 2, type: 'savings-goals', visible: true },
-  { i: 'monthly-overview', x: 2, y: 5, w: 2, h: 3, minW: 2, minH: 2, type: 'monthly-overview', visible: true },
-  { i: 'tips', x: 0, y: 8, w: 4, h: 2, minW: 2, minH: 2, type: 'tips', visible: true },
+  { i: 'balance', x: 0, y: 0, w: 2, h: 3, minW: 2, minH: 2, type: 'balance', visible: true },
+  { i: 'quick-actions', x: 2, y: 0, w: 2, h: 3, minW: 2, minH: 2, type: 'quick-actions', visible: true },
+  { i: 'transactions', x: 0, y: 3, w: 4, h: 4, minW: 2, minH: 3, type: 'transactions', visible: true },
+  { i: 'spending-chart', x: 0, y: 7, w: 4, h: 4, minW: 2, minH: 3, type: 'spending-chart', visible: true },
+  { i: 'savings-goals', x: 0, y: 11, w: 4, h: 3, minW: 2, minH: 2, type: 'savings-goals', visible: true },
+  { i: 'monthly-overview', x: 0, y: 14, w: 4, h: 4, minW: 2, minH: 3, type: 'monthly-overview', visible: true },
+  { i: 'tips', x: 0, y: 18, w: 4, h: 2, minW: 2, minH: 2, type: 'tips', visible: true },
 ];
